@@ -1,5 +1,6 @@
-<h1 align="center">Hi ! I'm Adelina.</h1>
-<h3 align="center">I'm a B.CompSci (Co-op) student focused on software engineering, backend systems, and computer vision.</h3>
+<h1 align="center">Hi! I'm Adelina.</h1>
+<h3 align="center">I'm a B.CompSci (Co-op) student focused on software engineering, </h3>
+<h3 align="center">backend systems, and computer vision.</h3>
 
 I’m currently working on **a mobile widget to identify planes.**
 
